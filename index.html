@@ -3,444 +3,576 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Lalit Kumar — Curriculum Vitae</title>
-<meta name="description" content="Academic CV of Dr. Lalit Kumar, Assistant Professor of Chemistry — Materials Chemistry, Perovskite Oxides, Magnetic &amp; Dielectric Materials.">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<title>AI × Fashion Technology — A Course in 30 Slides</title>
 <link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
 </head>
 <body>
 
-<button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-  <span></span><span></span><span></span>
-</button>
+<div id="tape"><div id="tape-fill"></div></div>
+<div id="rail"></div>
+<div id="counter"></div>
+<button id="prevBtn" class="navbtn" aria-label="Previous slide">←</button>
+<button id="nextBtn" class="navbtn" aria-label="Next slide">→</button>
 
-<aside class="sidebar" id="sidebar">
-  <div class="sidebar-motif" aria-hidden="true">
-    <svg viewBox="0 0 200 200" class="cell-bg">
-      <use href="#perovskite-cell"></use>
+<div id="deck">
+
+<!-- ================= 01 · TITLE ================= -->
+<section class="slide" data-title="Cover">
+  <svg id="thread-svg" viewBox="0 0 1200 700" preserveAspectRatio="none">
+    <path id="thread-path" d="M -20 600 C 200 500, 260 700, 420 560 S 700 380, 860 500 S 1100 300, 1220 380" />
+  </svg>
+  <div class="slide-inner">
+    <div class="eyebrow fade-up"><span class="tag thread">Course</span><span class="tag circuit">30 Modules</span></div>
+    <h1 class="h-display fade-up d1">AI × Fashion<br>Technology</h1>
+    <p class="lede fade-up d2">A studio-to-storefront tour of how artificial intelligence is reshaping design, forecasting, manufacturing, retail and the ethics of the fashion industry — with real case studies, live demos, and hands-on tasks for every module.</p>
+    <p class="italic-note fade-up d3" style="margin-top:28px;">Use ← → or swipe to move between slides. Start whenever you're ready.</p>
+  </div>
+</section>
+
+<!-- ================= 02 · WHAT IS AI IN FASHION ================= -->
+<section class="slide" data-title="What is AI in fashion">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">02</span><span class="tag">Foundations</span></div>
+      <h2 class="h-slide">What we mean by "AI in fashion"</h2>
+      <p class="lede">Not one tool — a set of machine-learning techniques layered across the entire lifecycle of a garment, from the first sketch to the returns bin.</p>
+      <ul class="list-clean" style="margin-top:20px;">
+        <li><b>Computer vision</b> — reading images of clothes, bodies and social posts</li>
+        <li><b>Generative models</b> — producing new designs, images, or copy from prompts</li>
+        <li><b>Recommendation systems</b> — matching people to products they'll keep</li>
+        <li><b>Forecasting models</b> — predicting demand, trends and sizing</li>
+        <li><b>Robotics & automation</b> — physically cutting, sewing, and moving goods</li>
+      </ul>
+    </div>
+    <svg class="diagram" viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="210" cy="190" r="170" fill="none" stroke="var(--line-strong)" stroke-dasharray="3 6"/>
+      <g font-size="12">
+        <g transform="translate(210,40)"><circle r="26" class="accent"/><text text-anchor="middle" dy="5" fill="#0E0D0C">Design</text></g>
+        <g transform="translate(360,150)"><circle r="26" class="circuit"/><text text-anchor="middle" dy="5" fill="#0E0D0C">Forecast</text></g>
+        <g transform="translate(320,320)"><circle r="26" fill="var(--foil)"/><text text-anchor="middle" dy="5" fill="#0E0D0C">Make</text></g>
+        <g transform="translate(100,320)"><circle r="26" class="accent"/><text text-anchor="middle" dy="5" fill="#0E0D0C">Sell</text></g>
+        <g transform="translate(60,150)"><circle r="26" class="circuit"/><text text-anchor="middle" dy="5" fill="#0E0D0C">Wear</text></g>
+      </g>
+      <text x="210" y="195" text-anchor="middle" fill="var(--paper-dim)" font-size="12">AI touches</text>
+      <text x="210" y="212" text-anchor="middle" fill="var(--paper-dim)" font-size="12">every loop</text>
     </svg>
   </div>
+</section>
 
-  <div class="sidebar-inner">
-    <div class="portrait-wrap">
-      <img src="assets/profile.jpg" alt="Portrait of Dr. Lalit Kumar" class="portrait">
-    </div>
-
-    <h1 class="name">Dr. Lalit&nbsp;Kumar</h1>
-    <p class="post-title">Assistant Professor</p>
-    <p class="subject">Chemistry — Materials &amp; Solid State</p>
-
-    <div class="credentials">M.Sc., Ph.D. (IIT&nbsp;Roorkee)</div>
-
-    <nav class="side-nav" aria-label="Section navigation">
-      <a href="#interests">Research Interests</a>
-      <a href="#education">Education</a>
-      <a href="#position">Academic Position</a>
-      <a href="#supervision">Student Supervision</a>
-      <a href="#competence">Research Competence</a>
-      <a href="#publications">Publications</a>
-      <a href="#conferences">Conferences &amp; FDPs</a>
-      <a href="#honours">Honours &amp; Awards</a>
-      <a href="#thesis">Doctoral Thesis</a>
-      <a href="#service">Service &amp; Miscellaneous</a>
-      <a href="#references">References</a>
-      <a href="#contact">Contact</a>
-    </nav>
-
-    <div class="sidebar-contact">
-      <a href="mailto:lalitgangwar90@gmail.com">lalitgangwar90@gmail.com</a>
-      <a href="tel:+919927791772">+91 99277 91772</a>
-    </div>
-
-    <div class="sidebar-footer">
-      <span>Bareilly, Uttar Pradesh, India</span>
+<!-- ================= 03 · COURSE MAP ================= -->
+<section class="slide" data-title="Course map">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">03</span><span class="tag">Roadmap</span></div>
+    <h2 class="h-slide">Five modules, thirty slides</h2>
+    <div class="grid-3" style="margin-top:10px;">
+      <div class="card"><h4>01 · Design</h4><p>Generative tools, moodboards, and how AI expands (not replaces) a designer's sketchbook.</p></div>
+      <div class="card"><h4>02 · Forecasting</h4><p>Reading trends out of millions of social images before they hit the runway.</p></div>
+      <div class="card"><h4>03 · Retail & CX</h4><p>Personalization, styling algorithms, virtual try-on and conversational commerce.</p></div>
+      <div class="card"><h4>04 · Supply Chain</h4><p>Demand prediction, automation on the cutting-room floor, and waste reduction.</p></div>
+      <div class="card"><h4>05 · Ethics & Future</h4><p>Bias, representation, labor, and where digital fashion goes next.</p></div>
+      <div class="card" style="border-color:var(--thread);"><h4 style="color:var(--thread);">Every module</h4><p>A real case study, a live in-browser demo, and a task you can run in class or as homework.</p></div>
     </div>
   </div>
-</aside>
+</section>
 
-<div class="scrim" id="scrim"></div>
-
-<main class="content">
-
-  <header class="hero" id="top">
-    <p class="eyebrow">Curriculum&nbsp;Vitae — For the position of Assistant&nbsp;Professor</p>
-    <h2 class="hero-line">New oxide structures, ordered one unit cell at a time.</h2>
-    <p class="hero-sub">Solid-state and materials chemist working on triple and quadruple perovskite oxides — ambient-pressure synthesis, structural ordering, and the magnetic, dielectric and electrocatalytic properties that follow from it.</p>
-    <div class="hero-facts">
-      <div class="fact">
-        <span class="fact-num">6</span>
-        <span class="fact-label">peer-reviewed publications</span>
-      </div>
-      <div class="fact">
-        <span class="fact-num">6</span>
-        <span class="fact-label">M.Sc. dissertations supervised</span>
-      </div>
-      <div class="fact">
-        <span class="fact-num">2021</span>
-        <span class="fact-label">joined Invertis University</span>
-      </div>
-      <div class="fact">
-        <span class="fact-num">2020</span>
-        <span class="fact-label">Ph.D., IIT Roorkee</span>
-      </div>
-    </div>
-  </header>
-
-  <!-- RESEARCH INTERESTS -->
-  <section class="section" id="interests">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Research Interests</h3>
-    <ul class="chip-list">
-      <li>Materials Chemistry</li>
-      <li>Magnetic, Dielectric &amp; Magnetoresistive Materials</li>
-      <li>Bi-functional Catalysts</li>
-      <li>Metal–Air Batteries</li>
-      <li>New Materials for Metal–Air Batteries</li>
-      <li>Structural &amp; Microstructural Modification of Materials</li>
-    </ul>
-  </section>
-
-  <!-- ACADEMIC POSITION -->
-  <section class="section" id="position">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Academic Position</h3>
-    <div class="entry">
-      <div class="entry-meta">
-        <span class="entry-date">Feb 2021 — Present</span>
-      </div>
-      <div class="entry-body">
-        <h4>Assistant Professor</h4>
-        <p class="entry-org">Department of Applied Sciences and Humanities, Invertis University, Bareilly, India</p>
-        <p><a href="https://www.invertisuniversity.ac.in/faculty-department-detail/lalit-kumar/8/1/7/7" target="_blank" rel="noopener">Faculty profile ↗</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section class="section" id="education">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Education</h3>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="entry-date">2014 — 2020</span></div>
-      <div class="entry-body">
-        <h4>Doctor of Philosophy (Ph.D.), Chemistry</h4>
-        <p class="entry-org">Indian Institute of Technology Roorkee, India</p>
-        <p><strong>Thesis:</strong> <em>"New Triple and Quadruple Perovskite Oxides: Synthesis, Structure and Properties"</em></p>
-        <p><strong>Supervisor:</strong> Dr. Tapas Kumar Mandal &nbsp;·&nbsp; <strong>Status:</strong> PhD Awarded</p>
-        <details class="coursework">
-          <summary>Doctoral coursework</summary>
-          <ul>
-            <li>Solid State Chemistry and its Applications</li>
-            <li>Characterization Techniques</li>
-            <li>Molecular and Crystal Structures</li>
-            <li>Structural Analysis of Nanomaterials</li>
-            <li>Seminar: "Structural Diversity of Inorganic Oxides with Similar Compositions"</li>
-          </ul>
-        </details>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="entry-date">2010 — 2012</span></div>
-      <div class="entry-body">
-        <h4>M.Sc., Physical Chemistry</h4>
-        <p class="entry-org">Mahatma Jyotiba Phule Rohilkhand University, Bareilly, India</p>
-        <p>70.80% — First Division</p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="entry-date">2007 — 2010</span></div>
-      <div class="entry-body">
-        <h4>B.Sc., Chemistry, Botany &amp; Zoology</h4>
-        <p class="entry-org">Mahatma Jyotiba Phule Rohilkhand University, Bareilly, India</p>
-        <p>66.74% — First Division</p>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-meta"><span class="entry-date">2005 — 2007</span></div>
-      <div class="entry-body">
-        <h4>Intermediate (10+2), Physics, Chemistry, Biology</h4>
-        <p class="entry-org">U.P. Board, Prayagraj (Allahabad)</p>
-        <p>70.20% — First Division</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section class="section" id="experience">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Teaching Experience</h3>
-    <div class="entry">
-      <div class="entry-meta"><span class="entry-date">2 years, during Ph.D.</span></div>
-      <div class="entry-body">
-        <h4>Lab Tutor</h4>
-        <p class="entry-org">M.Sc. and M.Tech. laboratory courses, Department of Chemistry, Indian Institute of Technology Roorkee</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SUPERVISION -->
-  <section class="section" id="supervision">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Student Supervision</h3>
-    <p class="section-lede">M.Sc. project dissertations supervised at Invertis University.</p>
-    <table class="supervision-table">
-      <thead>
-        <tr><th>Student</th><th>Period</th><th>Dissertation Title</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Simrandeep Kaur</td><td>Jan – May 2022</td><td>3D Perovskite Oxides: Synthesis and Properties</td></tr>
-        <tr><td>Jyoti Chamyal</td><td>Jan – May 2022</td><td>Double Perovskite Oxides: Structure and Properties</td></tr>
-        <tr><td>Pragati Gupta</td><td>Jan – May 2023</td><td>3D Perovskite Oxides: P-XRD Simulation and Structural Analysis</td></tr>
-        <tr><td>Apeksha Gangwar</td><td>Jan – May 2024</td><td>Double Perovskite Oxides: Structural Diversity and Properties</td></tr>
-        <tr><td>Sana Khan</td><td>Jan – May 2025</td><td>3D Perovskite Oxides: Structure and Application</td></tr>
-        <tr><td>Aarti</td><td>Jan – May 2025</td><td>Layered Perovskite Oxides: Structure and Application</td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <!-- COMPETENCE -->
-  <section class="section" id="competence">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Research Competence</h3>
-    <ul class="plain-list">
-      <li>Design and synthesis of new transition metal oxides and oxy-halides</li>
-      <li>Characterization by P-XRD, FE-SEM, EDS, TEM and XPS</li>
-      <li>Indexing of P-XRD patterns and least-squares lattice-parameter refinement using PROSZKI</li>
-      <li>P-XRD pattern simulation using POWDERCELL</li>
-      <li>Crystal structure refinement using FULLPROF; structure drawing with DIAMOND and VESTA</li>
-      <li>Magnetic and physical property measurement — SQUID magnetometer, PPMS, Impedance Analyzer</li>
-    </ul>
-  </section>
-
-  <!-- PUBLICATIONS -->
-  <section class="section" id="publications">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Publications</h3>
-
-    <ol class="pub-list">
-      <li>
-        <p class="pub-title">Ambient Pressure Synthesis and Structure and Magnetic Properties of a New A- and B-site Ordered Multinary Quadruple Perovskite</p>
-        <p class="pub-authors"><strong>Lalit Kumar</strong>, Sujan Sen, Tapas Kumar Mandal</p>
-        <p class="pub-venue">Dalton Trans. <strong>2024</strong>, 53, 11060</p>
-      </li>
-      <li>
-        <p class="pub-title">Smaller Rare-earth Cation and Mixed Valent Mn Incorporation as a Dual Strategy to Enhance Ferrimagnetic Ordering Temperatures in A-site Ordered Quadruple Perovskites, LnCu₃Mn₁₊ₓTi₃₋ₓO₁₂ (Ln = La, Nd; x = 0, 0.3)</p>
-        <p class="pub-authors"><strong>Lalit Kumar</strong>, Sujan Sen, Tapas Kumar Mandal</p>
-        <p class="pub-venue">Dalton Trans. <strong>2024</strong>, 53, 16661</p>
-      </li>
-      <li>
-        <p class="pub-title">Excellent Electrocatalytic Oxygen Evolution Reaction by Non-Noble Metal-Based 3D Perovskite Oxides Ba₃₋ₓSrₓMTiSbO₉ (x = 1, 1.5 for M = Co and x = 2 for Mn/Co)</p>
-        <p class="pub-authors">Sujan Sen, Megha Goyal, <strong>Lalit Kumar</strong>, Tapas Kumar Mandal</p>
-        <p class="pub-venue">ACS Appl. Energy Mater. <strong>2024</strong>, 7, 1495</p>
-      </li>
-      <li>
-        <p class="pub-title">Ambient Pressure Synthesis and Properties of LaCu₃Fe₂TiSbO₁₂: A New A-Site Ordered Ferrimagnetic Quadruple Perovskite</p>
-        <p class="pub-authors"><strong>Lalit Kumar</strong>, Joydeep Datta, Sujan Sen, Partha Pratim Ray, Tapas Kumar Mandal</p>
-        <p class="pub-venue">J. Solid State Chem. <strong>2021</strong>, 302, 122433</p>
-      </li>
-      <li>
-        <p class="pub-title">Composition Dependent 3C and 6H Perovskites, A₃MTiSbO₉ (A = Sr, Ba; M = Mn, Co): Structure, Magnetic and Dielectric Properties</p>
-        <p class="pub-authors"><strong>Lalit Kumar</strong>, Joydeep Datta, Partha Pratim Ray, Tapas Kumar Mandal</p>
-        <p class="pub-venue">J. Solid State Chem. <strong>2020</strong>, 282, 121116</p>
-      </li>
-      <li>
-        <p class="pub-title">Citrate Combustion Synthesized Al-doped CaCu₃Ti₄O₁₂ Quadruple Perovskite: Synthesis, Characterization and Multifunctional Properties</p>
-        <p class="pub-authors">Kamalesh Pal, Arka Dey, Rajkumar Jana, Partha P. Ray, Parthasarathi Bera, <strong>Lalit Kumar</strong>, Tapas Kumar Mandal, Paritosh Mohanty, Md. Motin Seikh, Arup Gayen</p>
-        <p class="pub-venue">Phys. Chem. Chem. Phys. <strong>2020</strong>, 22, 3499</p>
-      </li>
-      <li>
-        <p class="pub-title">A Revisit to the Effect of Annealing Temperature on Magnetic Properties of LaFe₀.₅Mn₀.₅O₃</p>
-        <p class="pub-authors">Uma Dutta, Debamalya Ghosh, Ariful Haque, <strong>Lalit Kumar</strong>, Tapas Kumar Mandal, Pravin S. Walke, Kamalesh Pal, Arup Gayen, Asish K. Kundu, Md. Motin Seikh</p>
-        <p class="pub-venue">J. Phys.: Condens. Matter <strong>2019</strong>, 31, 225801</p>
-      </li>
-    </ol>
-  </section>
-
-  <!-- CONFERENCES -->
-  <section class="section" id="conferences">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Conferences, Workshops &amp; Faculty Development Programs</h3>
-
+<!-- ================= 04 · TIMELINE ================= -->
+<section class="slide" data-title="Timeline">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">04</span><span class="tag">History</span></div>
+    <h2 class="h-slide">A short history of AI in fashion</h2>
+    <p class="lede">Click a point on the timeline.</p>
     <div class="timeline">
-      <div class="tl-item">
-        <span class="tl-date">Jul 2024</span>
-        <div class="tl-body"><h5>FDP: Data Analysis and Instrumentation Techniques for Translational Research</h5><p>Faculty of Science, Invertis University, Bareilly</p></div>
+      <div class="timeline-track" id="tl-track"></div>
+      <div class="timeline-labels" id="tl-labels"></div>
+      <div id="tl-detail"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 · WHY IT MATTERS ================= -->
+<section class="slide" data-title="Why it matters">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">05</span><span class="tag">Stakes</span></div>
+      <h2 class="h-slide">Why fashion companies are betting on this</h2>
+      <p class="lede">Fashion is a famously wasteful, guess-driven industry. AI is being adopted specifically to attack the guessing.</p>
+      <ul class="list-clean" style="margin-top:16px;">
+        <li>Trend platforms like Heuritech report roughly <b>90% accuracy</b> forecasting trend growth up to <b>24 months</b> ahead, scanning about <b>3 million</b> social images a day.</li>
+        <li>Stitch Fix's recommendation engine drives a service with over <b>2.3 million active clients</b> and roughly <b>1,600 human stylists</b> working alongside its algorithms.</li>
+        <li>Generative design lets brands cut physical sample rounds — fewer prototypes sewn, shipped and discarded before a style is finalized.</li>
+      </ul>
+    </div>
+    <div class="grid-3" style="grid-template-columns:1fr;gap:16px;">
+      <div class="card"><div class="stat">~90%</div><div class="stat-label">Trend forecast accuracy claimed by leading vision-based platforms</div></div>
+      <div class="card"><div class="stat">3M/day</div><div class="stat-label">Social images scanned by trend-forecasting AI</div></div>
+      <div class="card"><div class="stat">24 mo</div><div class="stat-label">How far ahead some platforms forecast color & silhouette trends</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 · GENERATIVE DESIGN INTRO ================= -->
+<section class="slide" data-title="Generative design intro">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">06</span><span class="tag thread">Module 01 · Design</span></div>
+      <h2 class="h-slide">Generative design, explained</h2>
+      <p class="lede">A generative model is trained on historical designs, fabric properties, and constraints — then asked to produce many new options that satisfy them.</p>
+      <p class="body-text">Instead of one designer drawing one sketch, the system proposes a <i>space</i> of designs across variables like silhouette, fit, colorway and material. Humans still choose, refine and approve — the model just widens the funnel of first drafts.</p>
+    </div>
+    <svg class="diagram" viewBox="0 0 380 300">
+      <text x="10" y="24" font-size="12">input constraints</text>
+      <rect x="10" y="36" width="120" height="60" rx="4" fill="none" stroke="var(--line-strong)"/>
+      <text x="20" y="58" font-size="11">fabric · fit</text>
+      <text x="20" y="76" font-size="11">sustainability</text>
+      <path d="M140 66 L190 66" stroke="var(--thread)" stroke-width="2" marker-end="url(#arrow)"/>
+      <circle cx="230" cy="66" r="34" class="accent"/>
+      <text x="230" y="70" text-anchor="middle" fill="#0E0D0C" font-size="11">model</text>
+      <path d="M264 66 L310 66" stroke="var(--circuit)" stroke-width="2"/>
+      <g transform="translate(300,20)">
+        <rect width="30" height="30" fill="var(--foil)"/>
+        <rect y="40" width="30" height="30" fill="var(--circuit)"/>
+        <rect y="80" width="30" height="30" fill="var(--thread)"/>
+      </g>
+      <text x="300" y="130" font-size="10" fill="var(--slate)">design variants</text>
+      <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--thread)"/></marker></defs>
+    </svg>
+  </div>
+</section>
+
+<!-- ================= 07 · CASE STUDY LEVI'S DESIGN ================= -->
+<section class="slide" data-title="Case study — Levi's generative design">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">07</span><span class="tag thread">Case Study</span></div>
+    <h2 class="h-slide">Levi's — generative design in denim</h2>
+    <div class="grid-2">
+      <div>
+        <p class="body-text">Levi's trains generative models on historical design data, fabric properties, customer preferences and sustainability parameters. Designers use them to rapidly generate design variations across material, fit, color and durability — including alternative materials like organic cotton, hemp blends or recycled fibers — then refine and select the strongest concepts.</p>
+        <p class="body-text">The reported effect: design cycles that used to take weeks or months compress into days, with fewer physical samples produced per season.</p>
       </div>
-      <div class="tl-item">
-        <span class="tl-date">May 2024</span>
-        <div class="tl-body"><h5>FDP: Emerging Trends and Developments in Simulation and Fabrication of Semiconductor Devices</h5><p>School of Electronics Engineering, VIT-AP University, Amaravati</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Mar 2024</span>
-        <div class="tl-body"><h5>"Systematic Ordering in Quadruple Perovskite Oxides" — 8th Int'l Conference on Recent Advances in Science 2024</h5><p>Invertis University, Bareilly</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Nov 2023</span>
-        <div class="tl-body"><h5>"Battery and Fuel Cells Comparative Study on Application with IoT Gadgets" — 2nd Int'l Conference on Communication, Security and AI 2023</h5><p>Galgotias University, Greater Noida</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Nov 2023</span>
-        <div class="tl-body"><h5>"Intellectual Property Right"</h5><p>Meerut Institute of Engineering &amp; Technology Kumaon, Haldwani</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Apr 2023</span>
-        <div class="tl-body"><h5>"Quadruple Perovskite Oxides: Structure and Properties" — 7th Int'l Conference on Recent Advances in Science 2023</h5><p>Invertis University, Bareilly</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Jul 2022</span>
-        <div class="tl-body"><h5>FDP: Tools and Techniques in Translational Research</h5><p>Faculty of Science, Invertis University, Bareilly</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Apr–May 2021</span>
-        <div class="tl-body"><h5>"Structural Diversity in 3D Perovskite Oxides" — 5th Int'l Conference on Recent Advances in Science 2021</h5><p>Invertis University, Bareilly</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Feb 2019</span>
-        <div class="tl-body"><h5>"Crystal Structure and Magnetic Properties of LnCu₃Mn₁₊ₓTi₃₋ₓO₁₂ (Ln = La, Nd; x = 0, 0.3) Quadruple Perovskites" — 1st Indian Materials Conclave &amp; 30th AGM MRSI 2019</h5><p>Indian Institute of Science, Bangalore</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Jul 2017</span>
-        <div class="tl-body"><h5>"A₃MTiSbO₉ (A = Sr, Ba; M = Mn, Co): Composition Dependent New 3C and 6H Perovskite Phases and Their Magnetic Properties" — ACS Symposium &amp; 21st CRSI National Symposium in Chemistry 2017</h5><p>Indian Institute of Chemical Technology, Hyderabad</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Apr 2017</span>
-        <div class="tl-body"><h5>"Nanofabrication Technologies"</h5><p>Indian Institute of Technology Roorkee</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Mar 2016</span>
-        <div class="tl-body"><h5>"Novel Thermoelectric Materials"</h5><p>Indian Institute of Technology Roorkee</p></div>
-      </div>
-      <div class="tl-item">
-        <span class="tl-date">Jan 2015</span>
-        <div class="tl-body"><h5>"Nano Drug Delivery Systems" (Industry–Academia Interaction)</h5><p>Indian Institute of Technology Roorkee</p></div>
+      <blockquote>What once took weeks or months in drafting, revising and sample-making can now be completed in days.
+        <cite>— reported outcome of Levi's generative design workflow</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 · DEMO GENERATIVE PATTERN ================= -->
+<section class="slide" data-title="Demo — generative pattern explorer">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">08</span><span class="tag circuit">Live Demo</span></div>
+    <h2 class="h-slide">Try it: a tiny generative design space</h2>
+    <p class="lede">This isn't a real fashion AI — it's a simplified stand-in so you can feel the idea: a model exploring a constrained space of palette + motif combinations, one "generation" at a time.</p>
+    <div class="demo-block">
+      <div style="display:flex; gap:24px; flex-wrap:wrap; align-items:center;">
+        <canvas id="gen-canvas" width="280" height="280" style="width:220px;height:220px;border-radius:6px;border:1px solid var(--line-strong);"></canvas>
+        <div>
+          <button class="btn" id="gen-btn">Generate variant</button>
+          <p id="gen-caption" class="italic-note" style="margin-top:14px;max-width:280px;"></p>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SKILLS -->
-  <section class="section" id="skills">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Key Skills</h3>
-    <ul class="plain-list">
-      <li>Materials chemistry software and databases: X'Pert HighScore, JCPDS, PROSZKI, POWDERCELL, FULLPROF, DIAMOND, VESTA</li>
-      <li>Data analysis with Origin</li>
-      <li>Well experienced with computer applications for routine and scientific work</li>
-      <li>Literature survey — abstracting, journal searching, and patent search, manual and electronic</li>
-    </ul>
-  </section>
-
-  <!-- HONOURS -->
-  <section class="section" id="honours">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Honours &amp; Awards</h3>
-    <ul class="plain-list">
-      <li><strong>Certificate of Honour</strong> — Best Programme, Invertis University, Bareilly, 2022</li>
-      <li><strong>Best Poster Award</strong> — ACS Symposium in Chemistry, 2017</li>
-      <li>21st CRSI National Symposium in Chemistry, 2017</li>
-      <li>Qualified National Eligibility Test (NET) with UGC-JRF, December 2013 — AIR 062</li>
-      <li>Qualified Graduate Aptitude Test in Engineering (GATE), 2013 and 2014</li>
-      <li>82nd rank, MJP Rohilkhand University Entrance Test 2010 (M.Sc. Admissions)</li>
-    </ul>
-  </section>
-
-  <!-- THESIS SUMMARY -->
-  <section class="section" id="thesis">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Summary of Doctoral Thesis</h3>
-    <div class="thesis-card">
-      <p class="thesis-quote">"New Triple and Quadruple Perovskite Oxides: Synthesis, Structure and Properties"</p>
-      <p>Transition metal oxides with perovskite and related structures continue to fascinate scientists for their structural diversity and the unique physical properties that follow. This work focused on the synthesis of new triple and quadruple perovskite oxides — most reported quadruple compounds are made at high pressure, but all compounds here were synthesized at ambient pressure.</p>
-      <p>New triple perovskite compositions A₃MTiSbO₉ (A = Sr, Ba; M = Mn, Co) were prepared by conventional solid-state reaction. Sr-containing compounds crystallize in the cubic 3C perovskite structure, while Ba analogues adopt the hexagonal 6H structure; the higher dielectric permittivity of the cubic phases is attributed to greater space-charge polarization at lower frequencies.</p>
-      <p>New A-site ordered quadruple perovskites, LnCu₃Mn₁₊ₓTi₃₋ₓO₁₂ (Ln = La, Nd; x = 0, 0.3), were synthesized at ambient pressure and crystallize in the Im3̄ space group with 1:3 A-site order and B-site cation disorder. Onset of ferrimagnetic order shifts to higher temperature on replacing La with Nd and introducing mixed Mn³⁺/Mn⁴⁺ valency — from ~60–80 K for the La compounds to ~110–140 K for the Nd compounds.</p>
-      <p>The A-site ordered quadruple perovskite LaCu₃Fe₂TiSbO₁₂ was also synthesized at ambient pressure, showing a ferrimagnetic transition near 60 K, hysteretic magnetization persisting to room temperature, and a high dielectric constant (over 1200) with low dielectric loss. Substituting Ti⁴⁺ with Ru⁴⁺ yielded a new A- and B-site ordered quadruple perovskite, LaCu₃Fe₂RuSbO₁₂, showing weak room-temperature ferrimagnetism, long-range order near 170 K, and markedly lower resistivity and activation energy than the Ti-based series.</p>
-      <p>Overall, the work opens routes to ambient-pressure synthesis of new B-cation ordered and disordered quadruple perovskites with higher global instability index (GII).</p>
+<!-- ================= 09 · TASK 1 ================= -->
+<section class="slide" data-title="Task 1">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">09</span><span class="tag thread">Task 01</span></div>
+    <h2 class="h-slide">Task — prompt a design concept</h2>
+    <div class="task-block">
+      <h4>Do this</h4>
+      <ol style="color:var(--paper-dim); line-height:1.9; font-size:14.5px; padding-left:20px;">
+        <li>Open any text-to-image tool you have access to (e.g. Adobe Firefly, Stable Diffusion, or your platform of choice).</li>
+        <li>Write three prompts for the same garment brief, changing only one constraint each time (fabric, silhouette, or sustainability angle).</li>
+        <li>Save the three outputs side by side.</li>
+        <li>In 150 words, write which constraint changed the result the most, and why a human designer would still need to intervene before production.</li>
+      </ol>
+      <p class="italic-note">Submit: 3 images + your 150-word reflection.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- SERVICE / MISC -->
-  <section class="section" id="service">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>Service &amp; Miscellaneous</h3>
-    <ul class="plain-list">
-      <li><strong>Co-convener</strong> — 7th International Conference on Recent Advances in Science 2023, Faculty of Science, Invertis University, Bareilly (Apr 28–29, 2023)</li>
-      <li><strong>Department LinkedIn Coordinator</strong> — Department of Applied Sciences and Humanities, Invertis University, Bareilly</li>
-      <li><strong>Department Subject Coordinator</strong> — Department of Applied Sciences and Humanities, Invertis University, Bareilly</li>
-      <li><strong>SC/ST Committee Member</strong> — Invertis University, Bareilly</li>
-      <li><strong>Proctorial Board Member</strong> — Invertis University, Bareilly</li>
-    </ul>
-  </section>
+<!-- ================= 10 · TREND FORECASTING ================= -->
+<section class="slide" data-title="Trend forecasting">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">10</span><span class="tag thread">Module 02 · Forecasting</span></div>
+      <h2 class="h-slide">Reading trends before they peak</h2>
+      <p class="lede">Trend-forecasting AI treats the internet's fashion photos as data: every outfit post is a labeled example of what real people are actually wearing.</p>
+      <p class="body-text">Platforms like Heuritech use computer vision to scan millions of public social images a day, detecting thousands of granular attributes — colors, prints, fabrics, silhouettes — across audience segments from niche "edgy" style leaders to the mainstream.</p>
+    </div>
+    <div class="card">
+      <h4>How the pipeline works</h4>
+      <ul class="list-clean">
+        <li>Define audience panels (edgy, trendy, mainstream)</li>
+        <li>Computer vision tags 2,000+ visual attributes per image</li>
+        <li>A forecasting "master algorithm" blends several models</li>
+        <li>Output: growth curves per trend, 12–24 months ahead</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-  <!-- REFERENCES -->
-  <section class="section" id="references">
-    <h3 class="section-title"><svg class="mark" viewBox="0 0 24 24"><use href="#mark-cell"/></svg>References</h3>
-    <div class="ref-grid">
-      <div class="ref-card">
-        <h5>Dr. Tapas Kumar Mandal</h5>
-        <p>Research Supervisor · Associate Professor</p>
-        <p>Department of Chemistry, Indian Institute of Technology Roorkee — 247667, Uttarakhand, India</p>
-        <p>+91-1332-285864</p>
-        <p><a href="mailto:tapas.mandal@cy.iitr.ac.in">tapas.mandal@cy.iitr.ac.in</a></p>
+<!-- ================= 11 · CASE STUDY HEURITECH ================= -->
+<section class="slide" data-title="Case study — Heuritech">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">11</span><span class="tag thread">Case Study</span></div>
+    <h2 class="h-slide">Heuritech — vision as a trend sensor</h2>
+    <div class="grid-2">
+      <p class="body-text">Founded in 2013 by machine-learning PhDs, Heuritech built a computer-vision pipeline that reads real social posts rather than curated catalog images — capturing what people actually wear, not just what brands publish. Its clients have included luxury and sportswear names such as Louis Vuitton, Dior and Moncler, who use the forecasts to plan collections and manage inventory.</p>
+      <blockquote>We had some intuitions that we wanted to test, and Heuritech helped us to validate those intuitions.
+        <cite>— Damien Bertrand, former General Manager, Dior</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 12 · DEMO TREND CHART ================= -->
+<section class="slide" data-title="Demo — trend chart">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">12</span><span class="tag circuit">Live Demo</span></div>
+    <h2 class="h-slide">Try it: a color-trend forecast</h2>
+    <p class="lede">Illustrative classroom data modeled on the shape of published 2026 color-trend forecasts (Cinnamon Brown, Tan/Neutral, Powder Pink). Toggle a trend to highlight it.</p>
+    <div class="demo-block">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+        <button class="btn alt trend-btn active" data-trend="Cinnamon Brown">Cinnamon Brown</button>
+        <button class="btn alt trend-btn" data-trend="Tan / Neutral">Tan / Neutral</button>
+        <button class="btn alt trend-btn" data-trend="Powder Pink">Powder Pink</button>
       </div>
-      <div class="ref-card">
-        <h5>Dr. P. Jeevanandam</h5>
-        <p>Professor</p>
-        <p>Department of Chemistry, Indian Institute of Technology Roorkee — 247667, Uttarakhand, India</p>
-        <p>+91-1332-285444</p>
-        <p><a href="mailto:p.jeevanandam@cy.iitr.ac.in">p.jeevanandam@cy.iitr.ac.in</a></p>
-      </div>
-      <div class="ref-card">
-        <h5>Dr. Paritosh Mohanty</h5>
-        <p>Professor</p>
-        <p>Department of Chemistry, Indian Institute of Technology Roorkee — 247667, Uttarakhand, India</p>
-        <p>+91-1332-284859</p>
-        <p><a href="mailto:pm@cy.iitr.ac.in">pm@cy.iitr.ac.in</a></p>
+      <div style="height:280px;"><canvas id="trendChart"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 13 · TASK 2 ================= -->
+<section class="slide" data-title="Task 2">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">13</span><span class="tag thread">Task 02</span></div>
+    <h2 class="h-slide">Task — become a human trend sensor</h2>
+    <div class="task-block">
+      <h4>Do this</h4>
+      <ol style="color:var(--paper-dim); line-height:1.9; font-size:14.5px; padding-left:20px;">
+        <li>Pick one color, silhouette, or fabric you've noticed repeating on social media this week.</li>
+        <li>Log 15 examples with source, date, and audience type (niche influencer vs. mainstream).</li>
+        <li>Build a simple table: attribute, count per day, your predicted trajectory (rising / peaking / fading).</li>
+        <li>Compare notes with a classmate — where did your predictions disagree, and why?</li>
+      </ol>
+      <p class="italic-note">Submit: your 15-row log + a 4-sentence trend call.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 14 · PERSONALIZATION OVERVIEW ================= -->
+<section class="slide" data-title="Personalization overview">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">14</span><span class="tag thread">Module 03 · Retail & CX</span></div>
+      <h2 class="h-slide">Personalization & recommendation engines</h2>
+      <p class="lede">The oldest and most proven use of AI in fashion retail: predicting what one specific person will actually keep.</p>
+      <p class="body-text">These systems combine explicit signals (style quizzes, size, stated preferences) with implicit ones (what you kept vs. returned, what you liked in a swipe feed) to rank an entire catalog for a single shopper.</p>
+    </div>
+    <div class="card">
+      <h4>Two flavors</h4>
+      <p><b>Item-based:</b> "people who liked this jacket also liked…"</p>
+      <p style="margin-top:10px;"><b>Profile-based:</b> a model of you — size, fit, palette, price sensitivity — matched directly against inventory.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 15 · STITCH FIX ALGORITHMS ================= -->
+<section class="slide" data-title="Case study — Stitch Fix algorithms">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">15</span><span class="tag thread">Case Study</span></div>
+    <h2 class="h-slide">Stitch Fix — styling as a data pipeline</h2>
+    <div class="grid-2">
+      <ul class="list-clean">
+        <li>New clients answer a <b>Style Profile</b> survey covering roughly <b>90 data points</b> — size, style, budget, lifestyle.</li>
+        <li><b>Style Shuffle</b>, a swipe feature, collects likes/dislikes on outfit images before a single box ships.</li>
+        <li>The <b>Outfit Creation Model</b> generates millions of candidate outfit pairings a day from current inventory and past purchases.</li>
+        <li>A human stylist reviews the algorithm's shortlist and makes the final call on the 5 items that ship.</li>
+      </ul>
+      <div class="card">
+        <h4>Human + AI, on purpose</h4>
+        <p>"What AI is really great at is narrowing things down and getting the information we need so the human can step in and make all of the connections that are nuanced to the client." — Sarah Funderburk, VP of Styling & Client Support, Stitch Fix</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CONTACT / FOOTER -->
-  <footer class="site-footer" id="contact">
-    <div class="footer-inner">
-      <h3>Contact</h3>
-      <p><a href="mailto:lalitgangwar90@gmail.com">lalitgangwar90@gmail.com</a> &nbsp;·&nbsp; +91 99277 91772</p>
-      <p class="footer-meta">Department of Applied Sciences and Humanities, Invertis University, Bareilly, Uttar Pradesh, India</p>
-      <p class="footer-note">Curriculum Vitae last updated June 2025</p>
+<!-- ================= 16 · STITCH FIX VISION ================= -->
+<section class="slide" data-title="Case study — Stitch Fix Vision">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">16</span><span class="tag thread">Case Study</span></div>
+      <h2 class="h-slide">Stitch Fix Vision — seeing yourself in the outfit</h2>
+      <p class="body-text">Launched in beta in October 2025, Vision uses generative AI to place a client's own likeness into full, shoppable outfits — including different real-world settings like a city street or a beach — built from the client's style profile and current trends.</p>
+      <p class="body-text">It sits alongside an AI Style Assistant, a conversational feature that helps clients put their preferences into words when they struggle to describe what they want.</p>
     </div>
-  </footer>
+    <div class="card">
+      <h4>Why it matters pedagogically</h4>
+      <p>Vision is a good teaching example because it's <i>generative</i> (creates new images) layered on top of something older and more proven: a <i>recommendation</i> engine that already knows the client's fit and taste.</p>
+    </div>
+  </div>
+</section>
 
-</main>
+<!-- ================= 17 · VIRTUAL TRY-ON / AI MODELS ================= -->
+<section class="slide" data-title="Virtual try-on and AI models">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">17</span><span class="tag thread">Case Study</span></div>
+    <h2 class="h-slide">Levi's — body-inclusive AI models</h2>
+    <div class="grid-2">
+      <p class="body-text">In 2023, Levi's partnered with Lalaland.ai, an Amsterdam digital-fashion studio, to pilot AI-generated models customizable across body type, age, size and skin tone — intended to supplement, not replace, human photoshoots, and to let shoppers see garments on bodies closer to their own.</p>
+      <p class="body-text">Separately, an internal Levi's AI hackathon produced a prototype called "Imagine on Me": generative AI that lets a shopper preview a product on themselves rather than only on a model.</p>
+    </div>
+    <div class="pill-row">
+      <span class="pill">customizable body type</span>
+      <span class="pill">customizable skin tone</span>
+      <span class="pill">fewer physical photoshoots</span>
+      <span class="pill">supplement, not replacement</span>
+    </div>
+  </div>
+</section>
 
-<!-- Shared SVG symbols -->
-<svg width="0" height="0" style="position:absolute">
-  <defs>
-    <g id="perovskite-cell">
-      <rect x="30" y="30" width="140" height="140" fill="none" stroke="currentColor" stroke-width="1"/>
-      <line x1="30" y1="30" x2="60" y2="10" stroke="currentColor" stroke-width="1"/>
-      <line x1="170" y1="30" x2="200" y2="10" stroke="currentColor" stroke-width="1"/>
-      <line x1="30" y1="170" x2="60" y2="150" stroke="currentColor" stroke-width="1"/>
-      <line x1="170" y1="170" x2="200" y2="150" stroke="currentColor" stroke-width="1"/>
-      <rect x="60" y="10" width="140" height="140" fill="none" stroke="currentColor" stroke-width="1"/>
-      <circle cx="30" cy="30" r="5" fill="currentColor"/>
-      <circle cx="170" cy="30" r="5" fill="currentColor"/>
-      <circle cx="30" cy="170" r="5" fill="currentColor"/>
-      <circle cx="170" cy="170" r="5" fill="currentColor"/>
-      <circle cx="60" cy="10" r="5" fill="currentColor"/>
-      <circle cx="200" cy="10" r="5" fill="currentColor"/>
-      <circle cx="60" cy="150" r="5" fill="currentColor"/>
-      <circle cx="200" cy="150" r="5" fill="currentColor"/>
-      <circle cx="115" cy="90" r="6" fill="currentColor"/>
-      <circle cx="100" cy="30" r="3.5" fill="currentColor"/>
-      <circle cx="130" cy="150" r="3.5" fill="currentColor"/>
-      <circle cx="45" cy="100" r="3.5" fill="currentColor"/>
-      <circle cx="185" cy="90" r="3.5" fill="currentColor"/>
-      <circle cx="115" cy="20" r="3.5" fill="currentColor"/>
-      <circle cx="115" cy="160" r="3.5" fill="currentColor"/>
-    </g>
-    <symbol id="mark-cell" viewBox="0 0 24 24">
-      <rect x="4" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.3"/>
-      <line x1="4" y1="8" x2="8" y2="4" stroke="currentColor" stroke-width="1.3"/>
-      <line x1="16" y1="8" x2="20" y2="4" stroke="currentColor" stroke-width="1.3"/>
-      <line x1="4" y1="20" x2="8" y2="16" stroke="currentColor" stroke-width="1.3"/>
-      <line x1="16" y1="20" x2="20" y2="16" stroke="currentColor" stroke-width="1.3"/>
-      <rect x="8" y="4" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.3"/>
-    </symbol>
-  </defs>
-</svg>
+<!-- ================= 18 · DEMO FITTING ================= -->
+<section class="slide" data-title="Demo — virtual fitting concept">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">18</span><span class="tag circuit">Live Demo</span></div>
+    <h2 class="h-slide">Try it: how a fit visualizer adapts</h2>
+    <p class="lede">An abstract stand-in for the concept — drag to see how a garment silhouette scales to a body parameter. Real tools use body-scan or photo data instead of a slider.</p>
+    <div class="demo-block">
+      <svg id="fit-svg" viewBox="0 0 320 260" style="width:220px;">
+        <ellipse id="fit-body" cx="160" cy="40" rx="34" ry="70" fill="var(--slate)"/>
+        <rect id="fit-garment" x="126" y="30" width="68" height="140" rx="14" fill="var(--thread)" opacity="0.85"/>
+      </svg>
+      <input type="range" id="fit-slider" min="0" max="100" value="40" style="width:100%;max-width:320px;margin-top:10px;">
+      <p id="fit-readout" class="italic-note" style="margin-top:10px;"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 19 · CHATBOTS ================= -->
+<section class="slide" data-title="Chatbots and conversational commerce">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">19</span><span class="tag thread">Case Study</span></div>
+      <h2 class="h-slide">Conversational commerce: Ask Indigo</h2>
+      <p class="body-text">Levi's "Ask Indigo" was an early fashion retail chatbot built to help shoppers talk through fit and product questions in natural language rather than filtering through menus — an early example of conversational commerce in apparel.</p>
+      <p class="body-text">Today's successors go further: Stitch Fix's AI Style Assistant uses generative imagery inside the conversation itself, so a client can react to a picture, not just describe one in words.</p>
+    </div>
+    <div class="card">
+      <h4>Design lens</h4>
+      <p>A good fashion chatbot isn't judged on how "smart" it sounds — it's judged on whether it reduces returns and increases confidence in a purchase.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 20 · TASK 3 ================= -->
+<section class="slide" data-title="Task 3">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">20</span><span class="tag thread">Task 03</span></div>
+    <h2 class="h-slide">Task — audit a real AI shopping feature</h2>
+    <div class="task-block">
+      <h4>Do this</h4>
+      <ol style="color:var(--paper-dim); line-height:1.9; font-size:14.5px; padding-left:20px;">
+        <li>Pick a live feature: a fit quiz, chatbot, or virtual try-on tool from any fashion retailer's site or app.</li>
+        <li>Use it as if you were actually buying something.</li>
+        <li>Score it 1–5 on: clarity, trust, and whether it changed your decision.</li>
+        <li>Write a 200-word critique — what would you change first, and why?</li>
+      </ol>
+      <p class="italic-note">Submit: screenshots + your scored critique.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 21 · SUPPLY CHAIN FORECASTING ================= -->
+<section class="slide" data-title="Supply chain forecasting">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">21</span><span class="tag thread">Module 04 · Supply Chain</span></div>
+      <h2 class="h-slide">Predicting demand before you cut fabric</h2>
+      <p class="lede">The same trend signals that inform design also feed inventory decisions: how much of a style to make, and for which markets.</p>
+      <p class="body-text">Platforms built for trend forecasting are explicitly marketed on reducing overstock and improving markdown strategy — spotting a declining trend early enough to stop over-ordering it.</p>
+    </div>
+    <div class="card">
+      <h4>The core trade-off</h4>
+      <p>Order too much → markdowns, waste, storage costs.<br>Order too little → stockouts, lost sales, disappointed customers. AI doesn't remove the trade-off — it narrows the margin of error.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 22 · MANUFACTURING AUTOMATION ================= -->
+<section class="slide" data-title="Manufacturing automation">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">22</span><span class="tag thread">Module 04 · Supply Chain</span></div>
+    <h2 class="h-slide">AI on the factory floor</h2>
+    <div class="grid-2">
+      <p class="body-text">Beyond decision-making software, AI increasingly guides physical production: vision-guided cutting systems that reduce fabric waste, robotic sewing lines that handle previously "unsewable-by-robot" soft materials, and automated quality inspection that flags defects faster than the human eye.</p>
+      <ul class="list-clean">
+        <li><b>Vision-guided cutting</b> — nesting pattern pieces to minimize offcuts</li>
+        <li><b>Robotic sewing</b> — handling flexible fabric through machine vision feedback loops</li>
+        <li><b>Automated inspection</b> — catching defects on the line, not after shipping</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 23 · SUSTAINABILITY ANGLE ================= -->
+<section class="slide" data-title="Sustainability angle">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">23</span><span class="tag circuit">Ethics & Impact</span></div>
+      <h2 class="h-slide">Can AI make fashion less wasteful?</h2>
+      <p class="lede">Two mechanisms show up again and again in real deployments.</p>
+      <ul class="list-clean" style="margin-top:12px;">
+        <li><b>Fewer physical samples</b> — generative design lets teams iterate digitally before cutting real fabric.</li>
+        <li><b>Tighter production runs</b> — better demand forecasts mean less overproduction sitting in warehouses or landfills.</li>
+      </ul>
+    </div>
+    <div class="card" style="border-color:var(--circuit);">
+      <h4>Worth interrogating</h4>
+      <p>Faster, cheaper design cycles can also enable <i>more</i> new styles, more often — the classic rebound effect. Efficiency gains don't automatically become sustainability gains unless a brand chooses to bank them as reduction, not growth.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 24 · DEMO SUPPLY CHAIN ================= -->
+<section class="slide" data-title="Demo — production simulator" id="sc-demo">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">24</span><span class="tag circuit">Live Demo</span></div>
+    <h2 class="h-slide">Try it: forecasting vs. overproduction</h2>
+    <p class="lede">Illustrative demo, not brand-specific data — toggle between a traditional buy and an AI-assisted forecast to see the shape of the effect.</p>
+    <div class="demo-block">
+      <div style="display:flex;gap:10px;margin-bottom:18px;">
+        <button class="btn alt sc-btn active" data-sc="trad">Traditional forecasting</button>
+        <button class="btn alt sc-btn" data-sc="ai">AI-assisted forecasting</button>
+      </div>
+      <div style="display:flex;gap:36px;align-items:flex-end;height:180px;">
+        <div style="text-align:center;">
+          <div id="sc-made" style="width:56px;height:100%;background:var(--slate);border-radius:3px 3px 0 0;"></div>
+          <span class="stat-label">Made</span>
+        </div>
+        <div style="text-align:center;">
+          <div id="sc-sold" style="width:56px;height:68%;background:var(--circuit);border-radius:3px 3px 0 0;transition:height .4s;"></div>
+          <span class="stat-label">Sold</span>
+        </div>
+        <div style="text-align:center;">
+          <div id="sc-waste" style="width:56px;height:32%;background:var(--thread);border-radius:3px 3px 0 0;transition:height .4s;"></div>
+          <span class="stat-label">Unsold / waste</span>
+        </div>
+      </div>
+      <p id="sc-label" class="italic-note" style="margin-top:16px;"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 25 · ETHICS BIAS ================= -->
+<section class="slide" data-title="Ethics — bias and representation">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">25</span><span class="tag circuit">Module 05 · Ethics</span></div>
+    <h2 class="h-slide">When "inclusive AI" backfires</h2>
+    <div class="grid-2">
+      <p class="body-text">When Levi's announced its Lalaland.ai pilot in 2023, framed partly around increasing diversity in product imagery, it drew significant public criticism: many argued the brand should hire a more diverse range of <i>real</i> models and photographers instead of simulating diversity with AI.</p>
+      <blockquote>We do not see this pilot as a means to advance diversity or as a substitute for the real action that must be taken to deliver on our diversity, equity and inclusion goals.
+        <cite>— Levi's follow-up statement, 2023</cite>
+      </blockquote>
+    </div>
+    <p class="body-text" style="margin-top:16px;max-width:800px;">The lesson for practitioners: representation technology and representation <i>commitments</i> are not interchangeable. AI can widen what's shown on a product page without changing who gets paid to be seen.</p>
+  </div>
+</section>
+
+<!-- ================= 26 · DATA PRIVACY ================= -->
+<section class="slide" data-title="Data and body privacy">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">26</span><span class="tag circuit">Module 05 · Ethics</span></div>
+      <h2 class="h-slide">Whose body data is this?</h2>
+      <p class="lede">Fit and sizing tools are built on some of the most personal data a retailer can collect: body measurements, uploaded photos, try-on history.</p>
+      <ul class="list-clean" style="margin-top:12px;">
+        <li>Who can access a body-scan or uploaded selfie after the session ends?</li>
+        <li>Is data reused to train future models without renewed consent?</li>
+        <li>Can a customer delete their profile and have it actually forgotten?</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Discussion prompt</h4>
+      <p>Before you evaluate any virtual try-on tool for its accuracy, ask what happens to the photo you just uploaded to use it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 27 · JOBS AND SKILLS ================= -->
+<section class="slide" data-title="Jobs and skills">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">27</span><span class="tag circuit">Module 05 · Ethics</span></div>
+    <h2 class="h-slide">Human-in-the-loop, by design</h2>
+    <div class="grid-2">
+      <p class="body-text">Stitch Fix's leadership has been explicit that automation is meant to free stylists for judgment calls, not replace them — letting algorithms handle narrowing-down while people handle nuance and relationships.</p>
+      <blockquote>One of the biggest trends is putting humans in the loop with AI.
+        <cite>— Noah Zamansky, VP of Product, Tech & Design, Stitch Fix</cite>
+      </blockquote>
+    </div>
+    <div class="pill-row">
+      <span class="pill">prompt writing</span>
+      <span class="pill">trend interpretation</span>
+      <span class="pill">AI output curation</span>
+      <span class="pill">ethics & QA review</span>
+      <span class="pill">client relationship skills</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 28 · FUTURE ================= -->
+<section class="slide" data-title="The future">
+  <div class="slide-inner grid-2">
+    <div>
+      <div class="eyebrow"><span class="idx">28</span><span class="tag circuit">Module 05 · Ethics & Future</span></div>
+      <h2 class="h-slide">Where this goes next</h2>
+      <ul class="list-clean">
+        <li><b>3D-native design</b> — garments modeled and fit-tested digitally before a single physical sample exists</li>
+        <li><b>Digital twins</b> — a virtual version of a product line used for planning, marketing and fit testing at once</li>
+        <li><b>Deeper personalization</b> — visualization tools like Stitch Fix Vision expanding from "one look" to full wardrobe planning</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Question to sit with</h4>
+      <p>As every step gets a model attached to it, what's the one part of making clothes you'd want to keep fully human — and why?</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 29 · TOOLS DIRECTORY ================= -->
+<section class="slide" data-title="Tools directory">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">29</span><span class="tag">Reference</span></div>
+    <h2 class="h-slide">A starter toolkit</h2>
+    <table class="spec">
+      <tr><th>Category</th><th>Tool</th><th>What it's for</th></tr>
+      <tr><td>Design / imagery</td><td>Adobe Firefly, Stable Diffusion, Midjourney</td><td>Text-to-image concepting and moodboards</td></tr>
+      <tr><td>3D & digital samples</td><td>CLO3D, Style3D</td><td>Digital garment fitting and prototyping</td></tr>
+      <tr><td>Trend forecasting</td><td>Heuritech, WGSN, Stylumia</td><td>Social-image trend analytics and reports</td></tr>
+      <tr><td>Styling / personalization</td><td>Stitch Fix Vision, recommendation engines</td><td>Outfit-level personalization at scale</td></tr>
+      <tr><td>Virtual models & try-on</td><td>Lalaland.ai</td><td>Customizable AI-generated fashion models</td></tr>
+    </table>
+    <p class="italic-note" style="margin-top:14px;">Tool landscapes change fast — treat this as a starting map, not a final answer, and verify current features before class.</p>
+  </div>
+</section>
+
+<!-- ================= 30 · CAPSTONE + CLOSE ================= -->
+<section class="slide" data-title="Capstone and resources">
+  <div class="slide-inner">
+    <div class="eyebrow"><span class="idx">30</span><span class="tag thread">Capstone</span></div>
+    <h2 class="h-slide">Final assignment</h2>
+    <div class="task-block">
+      <h4>Build a one-page AI feature pitch</h4>
+      <p class="body-text">Pick a real, specific problem in a fashion business of your choosing (a boutique, your own brand idea, or a well-known retailer). Propose one AI-powered feature to address it — covering: the problem, the AI technique involved, one real-world precedent from this course, one likely ethical risk, and how you'd measure success.</p>
+    </div>
+    <hr class="seam" style="margin:28px 0;">
+    <p class="body-text">Thanks for taking this course. Fashion technology moves quickly — treat every case study here as a snapshot, and keep checking what these companies (and their competitors) are shipping next.</p>
+  </div>
+</section>
+
+</div>
 
 <script src="script.js"></script>
 </body>

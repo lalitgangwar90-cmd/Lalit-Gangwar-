@@ -1,44 +1,42 @@
-# Dr. Lalit Kumar — Academic CV Website
+# AI × Fashion Technology — a 30-slide course
 
-A static, single-page academic CV site built for the position of Assistant Professor (Chemistry — Materials Chemistry / Perovskite Oxides). Ready to publish with **GitHub Pages** — no build step, no dependencies.
+A self-contained, static web deck teaching how AI is used across the fashion industry — design, trend forecasting, retail personalization, supply chain, and ethics — with real case studies (Levi's, Stitch Fix, Heuritech), live in-browser demos, and a task at the end of every module.
 
-## Contents
+**[→ View the live site](./index.html)** (or open `index.html` directly in a browser)
+
+## Structure
 
 ```
 .
-├── index.html          # all CV content
-├── style.css           # design system (colors, type, layout)
-├── script.js           # mobile nav + scroll-spy highlighting
-├── assets/
-│   ├── profile.jpg      # portrait photo
-│   └── img/favicon.svg  # site icon
+├── index.html     # all 30 slides (markup + copy)
+├── style.css      # design system: color tokens, type, layout, motion
+├── script.js      # slide navigation + all interactive demos
 └── README.md
 ```
 
-## Publish to GitHub Pages (2 minutes)
+No build step, no dependencies to install — it's plain HTML/CSS/JS plus one CDN script (Chart.js, for the trend-forecast demo). That means it deploys to GitHub Pages with zero configuration.
 
-1. Create a new repository on GitHub, e.g. `lalitkumar-cv` (or `<your-username>.github.io` if you want it at the root of your GitHub domain).
-2. Upload all files in this folder to the repository (keep the folder structure — `assets/` must stay alongside `index.html`).
-   - Easiest way: on the repo page, click **Add file → Upload files**, drag in everything from this folder, and commit.
-3. Go to **Settings → Pages** in the repository.
-4. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-5. Pick the **main** branch and the **/ (root)** folder, then click **Save**.
-6. GitHub will publish the site at:
-   - `https://<your-username>.github.io/<repository-name>/` — or
-   - `https://<your-username>.github.io/` if the repo is named `<your-username>.github.io`.
+## Deploying to GitHub Pages
 
-It usually takes 1–2 minutes for the first deployment to go live.
+1. Push this folder to a GitHub repository (as the repo root, or a `/docs` folder).
+2. In the repo, go to **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to "Deploy from a branch."
+4. Pick your branch and the folder this code lives in (`/ (root)` or `/docs`).
+5. Save — GitHub will publish the site at `https://<username>.github.io/<repo-name>/`.
 
-## Editing the content
+## Using it in class
 
-All CV text lives directly in `index.html`, organized by section with clear id anchors (`#education`, `#publications`, etc.). Update text there; no templating engine is used. Colors, fonts, and spacing are controlled from the top of `style.css` under the `:root` variables.
+- **Navigate:** arrow keys, on-screen arrow buttons, the left rail of dots, or swipe on mobile.
+- **Modules:** Design → Trend Forecasting → Retail & CX → Supply Chain → Ethics & Future.
+- **Demos (slides 8, 12, 18, 24):** small interactive widgets that simulate — not replicate — real AI tools, built so students can manipulate a variable and see the effect immediately.
+- **Tasks (slides 9, 13, 20, 30):** short assignments designed for in-class work or homework, tied directly to the module's case study.
 
-## Local preview
+## Notes on the content
 
-Just open `index.html` in a browser — everything runs client-side. For a local server (needed if you add features that require `fetch`), run from this folder:
+Case studies (Levi's, Stitch Fix, Heuritech) are drawn from public company announcements, newsroom posts, and reporting current as of mid-2026. Fashion tech moves fast — treat the "Tools directory" slide as a snapshot and verify current features before presenting.
 
-```
-python3 -m http.server 8000
-```
+## Customizing
 
-then visit `http://localhost:8000`.
+- Update copy directly in `index.html` — each slide is a `<section class="slide">` block with a clear comment header (`<!-- ===== 01 · TITLE ===== -->`).
+- Design tokens (colors, fonts, spacing) live at the top of `style.css` under `:root`.
+- Add a slide by copying an existing `<section>` block; the deck, rail, and progress bar all update automatically based on how many `.slide` elements exist — no JS changes needed.
